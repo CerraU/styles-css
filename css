@@ -1,0 +1,45 @@
+body {
+    background-color: #a83246;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1{
+  text-align: center;
+  color:#32a861;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+
+}
+
+img{
+  border: 2px solid #faf0f0;
+  margin: 20px;
+}
+
+h2{
+  color:#32a861
+}
+
+#description {
+  padding: 15px;
+  border: 20px solid #cfb0b0 ;
+  border-radius: 10px;
+}
+
+.ingredients-section {
+  background-color: #cfb0b0;
+  padding: 12px
+}
+
+.ingredients-section li{
+  color:#69174f
+}
+
+a{
+  color:#4a456e;
+  text-decoration: none
+}
+
+
+#more-recipes ul{
+  list-style-type: none;
+}
